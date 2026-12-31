@@ -3,7 +3,7 @@
 
 package:
   name: r-detectseparation
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aaa08c308968ab7762a59075a7669b46c162c04d2ec9215670c4125342322fc9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
